@@ -280,7 +280,7 @@ class DashboardPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final String user =
-        ModalRoute.of(context)!.settings.arguments as String? ?? "User";
+        ModalRoute.of(context)!.settings.arguments as String? ?? "";
 
     return Scaffold(
       appBar: AppBar(
