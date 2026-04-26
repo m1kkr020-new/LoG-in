@@ -98,7 +98,20 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Icon(Icons.person, size: 60),
+                  Container(
+                    width: 80,
+                    height: 80,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      image: DecorationImage(
+                        image: NetworkImage(
+                          'https://cdn-icons-png.flaticon.com/512/3135/3135715.png', // Ganti dengan URL gambar pilihanmu
+                        ),
+                        fit: BoxFit.cover,
+                      ),
+                    ),
+                  ),
+
                   SizedBox(height: 10),
                   Text("Login", style: TextStyle(fontSize: 18)),
 
