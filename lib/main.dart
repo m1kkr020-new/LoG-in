@@ -299,26 +299,6 @@ class DashboardPage extends StatelessWidget {
           SizedBox(height: 20),
           Text("Selamat datang, $user", style: TextStyle(fontSize: 18)),
 
-          SizedBox(height: 20),
-          ClipRRect(
-            borderRadius: BorderRadius.circular(
-              15,
-            ), // Agar sudut gambar melengkung
-            child: Image.network(
-              'https://picsum.photos/200/100', // Ganti dengan URL gambar pilihanmu
-              width: 300,
-              height: 150,
-              fit: BoxFit.cover,
-              errorBuilder: (context, error, stackTrace) {
-                return Icon(
-                  Icons.broken_image,
-                  size: 50,
-                ); // Muncul jika link mati
-              },
-            ),
-          ),
-          SizedBox(height: 10),
-
           Expanded(
             child: ListView.builder(
               itemCount: 10,
